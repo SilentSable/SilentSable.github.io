@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Info - Merycris Cuizon</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Merycris Cuizon</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact Info</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="photos.html">Photos</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Section -->
+    <section class="contact-section py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5">
+                    <h1 class="display-4 fw-bold mb-4">Get In Touch</h1>
+                    <div class="underline"></div>
+                    <p class="lead mt-4">I'd love to hear from you! Feel free to reach out through any of the following channels.</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-card p-5">
+                        <div class="row g-4">
+                            <!-- Email -->
+                            <div class="col-md-6">
+                                <div class="contact-item text-center p-4">
+                                    <i class="fas fa-envelope fa-3x mb-3"></i>
+                                    <h5>Email</h5>
+                                    <p class="text-muted mb-0">cuizonmerycris@gmail.com</p>
+                                    <a href="mailto:cuizonmerycris@gmail.com" class="btn btn-sm btn-outline-primary mt-3">Send Email</a>
+                                </div>
+                            </div>
+                            <!-- GitHub -->
+                            <div class="col-md-6">
+                                <div class="contact-item text-center p-4">
+                                    <i class="fab fa-github fa-3x mb-3"></i>
+                                    <h5>GitHub</h5>
+                                    <p class="text-muted mb-0">Check out my projects</p>
+                                    <a href="https://github.com/SilentSable" target="_blank" class="btn btn-sm btn-outline-primary mt-3">Visit GitHub</a>
+                                </div>
+                            </div>
+                            <!-- Phone -->
+                            <div class="col-md-6">
+                                <div class="contact-item text-center p-4">
+                                    <i class="fas fa-phone fa-3x mb-3"></i>
+                                    <h5>Phone</h5>
+                                    <p class="text-muted mb-0">Available for calls</p>
+                                    <a href="tel:+1234567890" class="btn btn-sm btn-outline-primary mt-3">Call Me</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="row justify-content-center mt-5">
+                <div class="col-lg-8">
+                    <div class="contact-form-card p-5">
+                        <h3 class="text-center mb-4">Send Me a Message</h3>
+                        <form id="contactForm">
+                            <div class="mb-3">
+                                <label for="name" class="form-label">Name</label>
+                                <input type="text" class="form-control" id="name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">Send Message</button>
+                            </div>
+                        </form>
+                        <div id="formMessage" class="mt-3 text-center"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2024 Merycris Cuizon. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+
